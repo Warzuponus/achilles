@@ -14,7 +14,7 @@
 #     writable workdir before restoring/scanning,
 #   * needs a real .NET project as the target (not a bare directory) -> the wrapper
 #     discovers the .sln/.csproj.
-FROM mcr.microsoft.com/dotnet/sdk:10.0@sha256:de4fe90a98845d75910b9769662465c84de1a934665c431279d1382b2bddc02b
+FROM mcr.microsoft.com/dotnet/sdk:11.0@sha256:2794448a07118a6eaf00f29ab5d2bf44928517ce5ff86505a63a69230374f599
 # Pinned by digest so a rebuild gets the same base; Dependabot proposes updates.
 
 ARG SCS_VERSION=5.6.7
